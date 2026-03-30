@@ -1,0 +1,63 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #43e97b, #38f9d7);
+  margin: 0;
+}
+
+header {
+  text-align: center;
+  color: white;
+  margin-top: 20px;
+}
+
+.container {
+  max-width: 700px;
+  margin: 30px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input, select {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background: #43e97b;
+  color: white;
+  border: none;
+  padding: 12px;
+  cursor: pointer;
+}
+
+.disciplina {
+  margin-top: 15px;
+  padding: 15px;
+  border-left: 6px solid #43e97b;
+  border-radius: 10px;
+}
+
+.progresso {
+  height: 10px;
+  background: #ddd;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+.barra {
+  height: 10px;
+  background: green;
+  border-radius: 5px;
+}
+
+.actions button {
+  margin-right: 5px;
+}
